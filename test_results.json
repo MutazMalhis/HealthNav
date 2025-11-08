@@ -1,0 +1,28 @@
+{
+  "timestamp": "2025-10-09T18:19:54.214760",
+  "model_name": "Decision Tree",
+  "all_files_exist": true,
+  "model_metrics": {
+    "accuracy": 0.7272727272727273,
+    "recall": 0.5925925925925926,
+    "roc_auc": 0.7938888888888889,
+    "brier_score": 0.1789417676370439,
+    "calibration_error": 0.09490146750283196
+  },
+  "safety_tests": {
+    "total": 6,
+    "passed": 5,
+    "failed": 1
+  },
+  "thresholds": {
+    "tau_low": 0.21977848569404,
+    "tau_high": 0.2273594583099656
+  },
+  "model_comparison": {
+    "best_model": "Decision Tree",
+    "val_roc_auc": 0.8696296296296296,
+    "test_roc_auc": 0.7938888888888889,
+    "generalization_gap": 0.07574074074074078
+  },
+  "all_tests_passed": false
+}

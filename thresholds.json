@@ -1,0 +1,12 @@
+{
+  "tau_low": 0.21977848569404,
+  "tau_high": 0.2273594583099656,
+  "calibration_method": "sigmoid",
+  "model_name": "Decision Tree",
+  "brier_score": 0.1789417676370439,
+  "brier_uncalibrated": 0.18474604532477562,
+  "recall_at_high": 0.9074074074074074,
+  "precision_at_high": 0.620253164556962,
+  "recall_at_low": 0.9444444444444444,
+  "precision_at_low": 0.5543478260869565
+}
